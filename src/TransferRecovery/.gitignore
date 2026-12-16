@@ -1,0 +1,16 @@
+/build/
+/runs/
+/.vscode/
+/.settings/
+/.clangd
+/.mxproject
+/mx.scratch
+/.venv/
+__pycache__/
+*.py[cod]
+*.elf
+*.map
+*.bin
+# These two fixed payloads are inputs to the recovery tests.
+!/tests/fixtures/FirmwareImageServer.bin
+!/tools/led-controller.bin
