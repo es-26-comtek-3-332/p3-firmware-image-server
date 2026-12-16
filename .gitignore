@@ -1,0 +1,12 @@
+# STM32 generated build files
+build/
+.cache/
+
+# Compiled firmware
+*.elf
+*.hex
+*.bin
+*.map
+
+# Local IDE settings
+.settings/
