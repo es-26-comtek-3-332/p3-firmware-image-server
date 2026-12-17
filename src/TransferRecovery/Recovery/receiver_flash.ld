@@ -59,11 +59,11 @@ RAM (xrw)      : ORIGIN = 0x20000000, LENGTH = 96K
 FLASH (rx)      : ORIGIN = 0x08000000, LENGTH = 256K
 }
 
-/* AC-FR10 storage. Neither sector is a loadable section in the application. */
+/* AC-FR09 storage. Neither sector is a loadable section in the application. */
 __recovery_a = ORIGIN(FLASH) + LENGTH(FLASH);
 __recovery_b = __recovery_a + 128K;
 ASSERT(__recovery_a == 0x08040000 && __recovery_b == 0x08060000,
-       "AC-FR10 requires dedicated flash sectors 6 and 7")
+       "AC-FR09 requires dedicated flash sectors 6 and 7")
 
 /* Highest address of the user mode stack */
 _estack = ORIGIN(RAM) + LENGTH(RAM);    /* end of RAM */

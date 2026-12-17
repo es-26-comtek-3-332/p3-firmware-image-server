@@ -1,0 +1,91 @@
+2026-12-13T22:13:19.157+01:00  Image: FirmwareImageServer.bin, 13252 bytes, 26 fragments (512 bytes each, final fragment 452 bytes), CRC-32/MPEG-2 0xCA9F69AA
+2026-12-13T22:13:19.157+01:00  Keep USB connected. Starting powered contact windows (0.25 s open, 10 s gap).
+2026-12-13T22:13:19.157+01:00  python -u tools/send_image.py --port COM3 --restart --contact-window 0.25 10 tests/fixtures/FirmwareImageServer.bin
+2026-12-13T22:13:19.353+01:00  Image CRC-32/MPEG-2 0xCA9F69AA
+2026-12-13T22:13:19.353+01:00  Contact window 1 open.
+2026-12-13T22:13:19.643+01:00  Contact window 1 closed.
+2026-12-13T22:13:19.643+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:13:29.604+01:00  Contact window 2 open.
+2026-12-13T22:13:29.658+01:00  Board has 0/26 packets saved.
+2026-12-13T22:13:29.658+01:00  Starting with packet 1.
+2026-12-13T22:13:29.734+01:00  Saved 1/26 packets.
+2026-12-13T22:13:29.857+01:00  Contact window 2 closed.
+2026-12-13T22:13:29.857+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:13:39.853+01:00  Contact window 3 open.
+2026-12-13T22:13:39.908+01:00  Board has 2/26 packets saved.
+2026-12-13T22:13:39.908+01:00  Starting with packet 3.
+2026-12-13T22:13:39.984+01:00  Saved 3/26 packets.
+2026-12-13T22:13:40.108+01:00  Contact window 3 closed.
+2026-12-13T22:13:40.108+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:13:50.103+01:00  Contact window 4 open.
+2026-12-13T22:13:50.158+01:00  Board has 4/26 packets saved.
+2026-12-13T22:13:50.158+01:00  Starting with packet 5.
+2026-12-13T22:13:50.234+01:00  Saved 5/26 packets.
+2026-12-13T22:13:50.358+01:00  Contact window 4 closed.
+2026-12-13T22:13:50.358+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:14:00.353+01:00  Contact window 5 open.
+2026-12-13T22:14:00.408+01:00  Board has 6/26 packets saved.
+2026-12-13T22:14:00.408+01:00  Starting with packet 7.
+2026-12-13T22:14:00.484+01:00  Saved 7/26 packets.
+2026-12-13T22:14:00.609+01:00  Contact window 5 closed.
+2026-12-13T22:14:00.609+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:14:10.603+01:00  Contact window 6 open.
+2026-12-13T22:14:10.658+01:00  Board has 8/26 packets saved.
+2026-12-13T22:14:10.658+01:00  Starting with packet 9.
+2026-12-13T22:14:10.734+01:00  Saved 9/26 packets.
+2026-12-13T22:14:10.857+01:00  Contact window 6 closed.
+2026-12-13T22:14:10.858+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:14:20.853+01:00  Contact window 7 open.
+2026-12-13T22:14:20.911+01:00  Board has 10/26 packets saved.
+2026-12-13T22:14:20.911+01:00  Starting with packet 11.
+2026-12-13T22:14:20.988+01:00  Saved 11/26 packets.
+2026-12-13T22:14:21.111+01:00  Contact window 7 closed.
+2026-12-13T22:14:21.112+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:14:31.103+01:00  Contact window 8 open.
+2026-12-13T22:14:31.158+01:00  Board has 12/26 packets saved.
+2026-12-13T22:14:31.158+01:00  Starting with packet 13.
+2026-12-13T22:14:31.234+01:00  Saved 13/26 packets.
+2026-12-13T22:14:31.356+01:00  Contact window 8 closed.
+2026-12-13T22:14:31.356+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:14:41.354+01:00  Contact window 9 open.
+2026-12-13T22:14:41.409+01:00  Board has 14/26 packets saved.
+2026-12-13T22:14:41.409+01:00  Starting with packet 15.
+2026-12-13T22:14:41.485+01:00  Saved 15/26 packets.
+2026-12-13T22:14:41.607+01:00  Contact window 9 closed.
+2026-12-13T22:14:41.608+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:14:51.604+01:00  Contact window 10 open.
+2026-12-13T22:14:51.658+01:00  Board has 16/26 packets saved.
+2026-12-13T22:14:51.659+01:00  Starting with packet 17.
+2026-12-13T22:14:51.734+01:00  Saved 17/26 packets.
+2026-12-13T22:14:51.857+01:00  Contact window 10 closed.
+2026-12-13T22:14:51.857+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:15:01.853+01:00  Contact window 11 open.
+2026-12-13T22:15:01.907+01:00  Board has 18/26 packets saved.
+2026-12-13T22:15:01.908+01:00  Starting with packet 19.
+2026-12-13T22:15:01.983+01:00  Saved 19/26 packets.
+2026-12-13T22:15:02.107+01:00  Contact window 11 closed.
+2026-12-13T22:15:02.107+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:15:12.104+01:00  Contact window 12 open.
+2026-12-13T22:15:12.158+01:00  Board has 20/26 packets saved.
+2026-12-13T22:15:12.159+01:00  Starting with packet 21.
+2026-12-13T22:15:12.234+01:00  Saved 21/26 packets.
+2026-12-13T22:15:12.358+01:00  Contact window 12 closed.
+2026-12-13T22:15:12.358+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:15:22.354+01:00  Contact window 13 open.
+2026-12-13T22:15:22.408+01:00  Board has 22/26 packets saved.
+2026-12-13T22:15:22.408+01:00  Starting with packet 23.
+2026-12-13T22:15:22.485+01:00  Saved 23/26 packets.
+2026-12-13T22:15:22.610+01:00  Contact window 13 closed.
+2026-12-13T22:15:22.610+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:15:32.604+01:00  Contact window 14 open.
+2026-12-13T22:15:32.658+01:00  Board has 24/26 packets saved.
+2026-12-13T22:15:32.658+01:00  Starting with packet 25.
+2026-12-13T22:15:32.734+01:00  Saved 25/26 packets.
+2026-12-13T22:15:32.879+01:00  Contact window 14 closed.
+2026-12-13T22:15:32.879+01:00  Out of contact. Next window in 10.0 s.
+2026-12-13T22:15:42.854+01:00  Contact window 15 open.
+2026-12-13T22:15:42.908+01:00  Board has 26/26 packets saved.
+2026-12-13T22:15:42.908+01:00  Complete. The board verified the image CRC-32/MPEG-2.
+2026-12-13T22:15:42.924+01:00  Elapsed from first window to verification: 143.555 s (including gaps).
+2026-12-13T22:15:42.925+01:00  Board counts at handshake (window, saved): [(2, 0), (3, 2), (4, 4), (5, 6), (6, 8), (7, 10), (8, 12), (9, 14), (10, 16), (11, 18), (12, 20), (13, 22), (14, 24), (15, 26)]
+2026-12-13T22:15:42.925+01:00  PASS: verified the complete image in window 15.

@@ -6,7 +6,7 @@ Open this directory (`src/TransferRecovery`) as a separate project in VS Code. T
 
 ## Build and test
 
-Run the following commands from `src/TransferRecovery`. Use a terminal with CMake 3.22 or later, Ninja and the Arm GNU toolchain on PATH. The reference build used STM32Cube GNU Tools for STM32 15.3.1+st.1. Use a Python environment with the dependencies in this directory.
+Run the following commands from `src/TransferRecovery`. Use a terminal with CMake 3.22 or later, Ninja and the Arm GNU toolchain on PATH. To reproduce all tests, use STM32Cube GNU Tools for STM32 `15.3.1+st.1`. Other compiler versions may produce a different firmware binary and prevent the AC-QR01 emulator test from running. Use a Python environment with the dependencies in this directory.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -31,16 +31,6 @@ python tools/run_hardware_tests.py --port COM3
 
 The fixed input is `tests/fixtures/FirmwareImageServer.bin`, a 13,252-byte copy of the Transfer Recovery firmware with 26 fragments and CRC-32/MPEG-2 `0xCA9F69AA`. The receiver stores the uploaded copy as data. Rebuilding the receiver leaves this input unchanged. The runner calculates the size, count and CRC for each run.
 
-## Code map
-
-- `Core/Src/main.c` initializes the receiver and polls USART2.
-- `Recovery/receiver.c` checks incoming frames and sends acknowledgments.
-- `Recovery/store.c` saves checkpoints and restores progress. Start with `Store_SavePacket`, `Store_Mount` and `restore_progress`.
-- `Recovery/crc32.c` and `Recovery/nv.c` handle CRC calculations and flash access.
-- `Recovery/receiver_flash.ld` reserves sectors 6 and 7. The linker script still carries the earlier AC-FR10 identifier. Transfer Recovery is AC-FR09 in the report.
-- `tools/send_image.py` implements the PC sender. `tools/run_hardware_tests.py` runs the two hardware tests.
-- `Core`, `Drivers`, `cmake`, the startup file and the CubeMX configuration provide the target and build support. The driver license files are included.
-
 ## Supplementary AC-QR01 check
 
 ```powershell
@@ -50,3 +40,35 @@ python -B tests/check_ac_qr01.py
 This separate emulator check uses `tools/led-controller.bin` as a previous completed image and the fixed Transfer Recovery image as the new upload. It checks the reference build against the fixed binary before simulating resets. A different toolchain can produce a different binary and fail that precondition.
 
 The spare sector is used for recovery. Retrying a partially programmed fragment can erase a previously completed image in that sector. This prototype does not guarantee retention of two firmware versions.
+
+## Recorded acceptance test results
+
+| Test | Result | Observation |
+|---|---|---|
+| AC-FR09 – Reboot recovery | Pass | All eight fragments were retained after power loss. Reception resumed from fragment nine and all 26 fragments were verified. |
+| AC-FR09 – Contact windows | Pass | The complete image was verified across 15 contact windows in 143.555 seconds, including communication gaps. |
+| AC-QR01 – Operational reliability | Partial pass | Transfer progress was recovered in all three scenarios. The previous firmware image was lost in two interrupted-write scenarios. |
+
+The AC-FR09 tests were performed on a physical NUCLEO-F401RE.
+The AC-QR01 test was performed using the Unicorn ARM emulator
+with simulated Flash operations.
+
+### Test logs
+
+- [Reboot recovery](tests/results/AC-FR09-test-1-reboot.txt)
+- [Satellite contact windows](tests/results/AC-FR09-test-2-windows.txt)
+- [Operational reliability](tests/results/AC-QR01-emulator-results.txt)
+
+The AC-QR01 script can finish successfully even when the previous
+firmware image is lost. The previous-image checks in the output
+must therefore be inspected when evaluating the acceptance criterion.
+
+## Code map
+
+- `Core/Src/main.c` initializes the receiver and polls USART2.
+- `Recovery/receiver.c` checks incoming frames and sends acknowledgments.
+- `Recovery/store.c` saves checkpoints and restores progress. Start with `Store_SavePacket`, `Store_Mount` and `restore_progress`.
+- `Recovery/crc32.c` and `Recovery/nv.c` handle CRC calculations and flash access.
+- `Recovery/receiver_flash.ld` reserves Flash sectors 6 and 7 for AC-FR09.
+- `tools/send_image.py` implements the PC sender. `tools/run_hardware_tests.py` runs the two hardware tests.
+- `Core`, `Drivers`, `cmake`, the startup file and the CubeMX configuration provide the target and build support. The driver license files are included.

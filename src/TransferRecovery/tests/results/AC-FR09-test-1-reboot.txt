@@ -1,0 +1,40 @@
+2026-12-13T22:13:01.536+01:00  Image: FirmwareImageServer.bin, 13252 bytes, 26 fragments (512 bytes each, final fragment 452 bytes), CRC-32/MPEG-2 0xCA9F69AA
+2026-12-13T22:13:01.537+01:00  python -u tools/send_image.py --port COM3 --restart --stop-after-packets 8 tests/fixtures/FirmwareImageServer.bin
+2026-12-13T22:13:01.740+01:00  Image CRC-32/MPEG-2 0xCA9F69AA
+2026-12-13T22:13:02.635+01:00  Board has 0/26 packets saved.
+2026-12-13T22:13:02.636+01:00  Starting with packet 1.
+2026-12-13T22:13:02.687+01:00  Saved 1/26 packets.
+2026-12-13T22:13:02.738+01:00  Saved 2/26 packets.
+2026-12-13T22:13:02.789+01:00  Saved 3/26 packets.
+2026-12-13T22:13:02.841+01:00  Saved 4/26 packets.
+2026-12-13T22:13:02.891+01:00  Saved 5/26 packets.
+2026-12-13T22:13:02.942+01:00  Saved 6/26 packets.
+2026-12-13T22:13:02.994+01:00  Saved 7/26 packets.
+2026-12-13T22:13:03.045+01:00  Saved 8/26 packets.
+2026-12-13T22:13:03.046+01:00  Test window closed after 8 packets.
+2026-12-13T22:13:09.085+01:00  Operator confirmed USB step. Windows reports COM3 absent.
+2026-12-13T22:13:17.984+01:00  Operator confirmed USB step. Windows reports COM3 present.
+2026-12-13T22:13:17.984+01:00  python -u tools/send_image.py --port COM3 tests/fixtures/FirmwareImageServer.bin
+2026-12-13T22:13:18.183+01:00  Image CRC-32/MPEG-2 0xCA9F69AA
+2026-12-13T22:13:18.212+01:00  Board has 8/26 packets saved.
+2026-12-13T22:13:18.212+01:00  Starting with packet 9.
+2026-12-13T22:13:18.263+01:00  Saved 9/26 packets.
+2026-12-13T22:13:18.314+01:00  Saved 10/26 packets.
+2026-12-13T22:13:18.366+01:00  Saved 11/26 packets.
+2026-12-13T22:13:18.418+01:00  Saved 12/26 packets.
+2026-12-13T22:13:18.470+01:00  Saved 13/26 packets.
+2026-12-13T22:13:18.521+01:00  Saved 14/26 packets.
+2026-12-13T22:13:18.573+01:00  Saved 15/26 packets.
+2026-12-13T22:13:18.624+01:00  Saved 16/26 packets.
+2026-12-13T22:13:18.675+01:00  Saved 17/26 packets.
+2026-12-13T22:13:18.726+01:00  Saved 18/26 packets.
+2026-12-13T22:13:18.777+01:00  Saved 19/26 packets.
+2026-12-13T22:13:18.829+01:00  Saved 20/26 packets.
+2026-12-13T22:13:18.879+01:00  Saved 21/26 packets.
+2026-12-13T22:13:18.930+01:00  Saved 22/26 packets.
+2026-12-13T22:13:18.982+01:00  Saved 23/26 packets.
+2026-12-13T22:13:19.033+01:00  Saved 24/26 packets.
+2026-12-13T22:13:19.084+01:00  Saved 25/26 packets.
+2026-12-13T22:13:19.131+01:00  Saved 26/26 packets.
+2026-12-13T22:13:19.132+01:00  Complete. The board verified the image CRC-32/MPEG-2.
+2026-12-13T22:13:19.156+01:00  PASS: resumed at fragment 9 after power loss and verified all 26 fragments.

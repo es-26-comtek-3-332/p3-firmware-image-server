@@ -1,0 +1,31 @@
+AC-QR01 supplementary ARM emulation run 2026-12-16T22:35:29.118758+01:00
+Unicorn, simulated flash operations. No hardware reset was performed.
+Previously completed image: tools/led-controller.bin, 8528 bytes, CRC 0xE16FFE86
+New upload: tests/fixtures/FirmwareImageServer.bin, 13252 bytes, CRC 0xCA9F69AA
+Debug ELF flash load bytes match the fixed Transfer Recovery binary.
+Baseline: first image complete in sector 6. Eight fragments of the new upload committed in sector 7.
+
+Between fragments 8 and 9
+After reboot: 8 saved, 4096 bytes, header and eight checkpoints match. Previous image unchanged.
+After fragment 9 is accepted: previous image still present byte-for-byte: True
+Sector 6 now contains the first nine fragments of the new image: False
+After completion and another reset: new image matches all 13252 bytes.
+Previous image still present byte-for-byte: True
+
+During data write for fragment 9
+Simulated cut after two bytes of a four-byte word at 0x08062000.
+After reboot: 8 saved, 4096 bytes, header and eight checkpoints match. Previous image unchanged.
+After fragment 9 is accepted: previous image still present byte-for-byte: False
+Sector 6 now contains the first nine fragments of the new image: True
+After completion and another reset: new image matches all 13252 bytes.
+Previous image still present byte-for-byte: False
+
+During count write for fragment 9
+Simulated cut after two bytes of a four-byte word at 0x08060084.
+After reboot: 8 saved, 4096 bytes, header and eight checkpoints match. Previous image unchanged.
+After fragment 9 is accepted: previous image still present byte-for-byte: False
+Sector 6 now contains the first nine fragments of the new image: True
+After completion and another reset: new image matches all 13252 bytes.
+Previous image still present byte-for-byte: False
+
+Presence means raw image bytes in either sector, not availability through the active-image interface.
