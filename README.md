@@ -1,6 +1,6 @@
 # Firmware Image Server for AAUSAT6
 
-This repository contains the proof of concept developed by COMTEK3, Group 332, as part of the P3 semester project at Aalborg University during the autumn semester of 2026.
+This repository contains the proof of concept developed by COMTEK3, Group 332, as part of the P3 semester project at Aalborg University during the fall semester of 2026.
 
 The project investigates how firmware images can be received, stored and verified on board AAUSAT6 despite communication interruptions, unexpected reboots and memory corruption.
 
